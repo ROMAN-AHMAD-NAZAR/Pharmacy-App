@@ -1,0 +1,75 @@
+{
+  "name": "al-shifa-medicose",
+  "version": "1.0.0",
+  "description": "Al Shifa Medicose Pharmacy Management System",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder",
+    "dist": "npm run build:next && electron-builder",
+    "build:next": "cd .. && npm run build"
+  },
+  "author": "Al Shifa Medicose",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1"
+  },
+  "build": {
+    "appId": "com.alshifa.medicose",
+    "productName": "Al Shifa Medicose",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "assets/**/*"
+    ],
+    "extraFiles": [
+      {
+        "from": "../.next",
+        "to": "resources/app/.next",
+        "filter": ["**/*"]
+      },
+      {
+        "from": "../backend",
+        "to": "resources/app/backend",
+        "filter": ["**/*"]
+      },
+      {
+        "from": "../node_modules",
+        "to": "resources/app/node_modules",
+        "filter": ["**/*"]
+      },
+      {
+        "from": "../package.json",
+        "to": "resources/app/package.json"
+      }
+    ],
+    "extraResources": [
+      {
+        "from": "../backend/pharmacy.db",
+        "to": "app/backend/pharmacy.db"
+      }
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "assets/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    },
+    "mac": {
+      "target": "dmg",
+      "icon": "assets/icon.png"
+    },
+    "linux": {
+      "target": "AppImage",
+      "icon": "assets/icon.png"
+    }
+  }
+}

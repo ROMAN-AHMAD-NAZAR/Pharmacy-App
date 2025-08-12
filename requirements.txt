@@ -1,0 +1,187 @@
+# Al Shifa Medicose Pharmacy Management System - Requirements
+
+# =============================================================================
+# SYSTEM REQUIREMENTS
+# =============================================================================
+
+# Operating System:
+# - Windows 10/11 (64-bit)
+# - macOS 10.15+ (Catalina or later)
+# - Ubuntu 18.04+ / Debian 10+ / CentOS 7+
+# - Any Linux distribution with Node.js support
+
+# Hardware Requirements:
+# - RAM: Minimum 4GB, Recommended 8GB or more
+# - Storage: At least 2GB free space (for application + dependencies)
+# - CPU: Any modern processor (2015 or later)
+# - Network: Internet connection for initial setup
+
+# Browser Requirements:
+# - Google Chrome 90+ (Recommended)
+# - Mozilla Firefox 88+
+# - Microsoft Edge 90+
+# - Safari 14+ (macOS)
+# - Any modern browser with JavaScript enabled
+
+# =============================================================================
+# SOFTWARE REQUIREMENTS
+# =============================================================================
+
+# Node.js:
+# - Version: 18.0.0 or higher (LTS recommended)
+# - Download: https://nodejs.org/
+# - Verify: node --version && npm --version
+
+# Package Manager:
+# - npm (comes with Node.js)
+# - pnpm (optional, for faster installs): npm install -g pnpm
+# - yarn (optional): npm install -g yarn
+
+# =============================================================================
+# FRONTEND DEPENDENCIES (package.json)
+# =============================================================================
+
+# Core Framework
+next>=15.2.4
+react>=19.0.0
+react-dom>=19.0.0
+typescript>=5.0.0
+
+# UI Components and Styling
+@radix-ui/react-accordion>=1.2.2
+@radix-ui/react-alert-dialog>=1.1.4
+@radix-ui/react-aspect-ratio>=1.1.1
+@radix-ui/react-avatar>=1.1.2
+@radix-ui/react-checkbox>=1.1.3
+@radix-ui/react-collapsible>=1.1.2
+@radix-ui/react-context-menu>=2.2.4
+@radix-ui/react-dialog>=1.1.4
+@radix-ui/react-dropdown-menu>=2.1.4
+@radix-ui/react-hover-card>=1.1.4
+@radix-ui/react-label>=2.1.1
+@radix-ui/react-menubar>=1.1.4
+@radix-ui/react-navigation-menu>=1.2.3
+@radix-ui/react-popover>=1.1.4
+@radix-ui/react-progress>=1.1.1
+@radix-ui/react-radio-group>=1.2.2
+@radix-ui/react-scroll-area>=1.2.2
+@radix-ui/react-select>=2.1.4
+@radix-ui/react-separator>=1.1.1
+@radix-ui/react-slider>=1.2.2
+@radix-ui/react-slot>=1.1.1
+@radix-ui/react-switch>=1.0.0
+@radix-ui/react-tabs>=1.0.0
+@radix-ui/react-toast>=1.2.4
+@radix-ui/react-toggle>=1.1.1
+@radix-ui/react-toggle-group>=1.1.1
+@radix-ui/react-tooltip>=1.1.6
+
+# Styling and UI Utilities
+class-variance-authority>=0.7.1
+clsx>=2.1.1
+tailwind-merge>=2.5.5
+tailwindcss-animate>=1.0.7
+tailwindcss>=3.4.17
+autoprefixer>=10.4.20
+postcss>=8.5.0
+
+# Date and Time
+date-fns>=4.1.0
+react-day-picker>=8.10.1
+
+# Icons
+lucide-react>=0.454.0
+
+# Forms and Validation
+react-hook-form>=7.54.1
+@hookform/resolvers>=3.9.1
+zod>=3.24.1
+
+# Charts and Data Visualization
+recharts>=2.15.0
+
+# Development Tools
+eslint>=8.0.0
+eslint-config-next>=15.0.0
+concurrently>=9.2.0
+
+# Type Definitions
+@types/node>=22.0.0
+@types/react>=19.0.0
+@types/react-dom>=19.0.0
+
+# =============================================================================
+# BACKEND DEPENDENCIES (backend/package.json)
+# =============================================================================
+
+express>=5.1.0
+cors>=2.8.5
+sqlite3>=5.1.7
+
+# =============================================================================
+# INSTALLATION INSTRUCTIONS
+# =============================================================================
+
+# Step 1: Install Node.js
+# - Download from https://nodejs.org/
+# - Choose LTS version (recommended)
+# - Run installer and follow instructions
+# - Verify installation: node --version && npm --version
+
+# Step 2: Clone or Download the Application
+# - Extract the application files to a folder
+# - Open terminal/command prompt in the application folder
+
+# Step 3: Install Dependencies
+# Option A (using npm):
+# npm install
+# cd backend && npm install
+
+# Option B (using pnpm - faster):
+# npm install -g pnpm
+# pnpm install
+# cd backend && pnpm install
+
+# Option C (using yarn):
+# npm install -g yarn
+# yarn install
+# cd backend && yarn install
+
+# Step 4: Build the Application
+# npm run build
+
+# Step 5: Start the Application
+# Option A: Use the executable (if available)
+# - Double-click Al-Shifa-Medicose.exe
+
+# Option B: Use the launcher script
+# - Double-click start-pharmacy.bat (Windows)
+# - Or run: node launcher.js
+
+# Option C: Manual start
+# - Terminal 1: node backend/server.js
+# - Terminal 2: npm start
+
+# =============================================================================
+# PORTS AND URLS
+# =============================================================================
+
+# Frontend: http://localhost:3000
+# Backend API: http://localhost:4000
+# Database: SQLite (local file)
+# Backups: Stored in user's home directory
+
+# =============================================================================
+# TROUBLESHOOTING
+# =============================================================================
+
+# Common Issues:
+# 1. "Node.js not found" - Install Node.js from https://nodejs.org/
+# 2. "Port already in use" - Close other applications using ports 3000/4000
+# 3. "Build failed" - Check Node.js version (must be 18+)
+# 4. "Permission denied" - Run as administrator (Windows) or use sudo (Linux/Mac)
+
+# Support:
+# - Check the README.md file for detailed instructions
+# - Ensure all dependencies are installed correctly
+# - Verify Node.js version meets requirements 
